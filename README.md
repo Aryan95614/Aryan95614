@@ -1,16 +1,7 @@
-# ⚡ About Me:
+Building low-latency ML inference systems in **Rust** and **CUDA / PTX**. B.Math AI + CS @ UWaterloo.
 
-🎓 I am currently studying AI + Statistics at the University of Waterloo.  
+- **[Anvil-1 (`anvil-rt`)](https://github.com/Aryan95614/anvil-rt)** — Rust + custom INT8 `mma.sync` PTX runtime running Physical Intelligence's 3.3B `π0.5` in 323.4 ms inside 4.8 GB on an 8 GB Jetson Orin Nano, beating `cuBLAS` INT8 by 6.3% per layer ([writeup](https://aryanlikestocode.com/writings/anvil-1)).
+- **GPU Kernels** — Merged cuTile Tensor Core kernels in [`NVIDIA/TileGym`](https://github.com/NVIDIA/TileGym) ([#211](https://github.com/NVIDIA/TileGym/pull/211), [#212](https://github.com/NVIDIA/TileGym/pull/212)).
+- **Experience** — Applied MLE @ **Shopify** · ML Infra @ **Netflix / Anaconda Metaflow** (GSoC '26) · SWE @ **Delta Air Lines** · MLE @ **Martin (YC '23)**.
 
-💻 I am passionate about ML, Cloud + Backend Engineering. 
-
-🌟 I am an engineer at **GSoC '26 Metaflow** currently.  
-
-📬 How to contact me: You can reach me via email at [a29dhawa@uwaterloo.ca](mailto:a29dhawa@uwaterloo.ca) or connect with me on LinkedIn at [Aryan](https://www.linkedin.com/in/aryan-dhawan/).    
-🌐 Personal website: [https://aryanlikestocode.com/](https://aryanlikestocode.com/) 
-
----
-
-# 💻 Tech Stack:
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Native](https://img.shields.io/badge/react%20native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Supabase](https://img.shields.io/badge/supabase-%2300C4CC.svg?style=for-the-badge&logo=supabase&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
+[aryanlikestocode.com](https://aryanlikestocode.com) · [a29dhawa@uwaterloo.ca](mailto:a29dhawa@uwaterloo.ca)
